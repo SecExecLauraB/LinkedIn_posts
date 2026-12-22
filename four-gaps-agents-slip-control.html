@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Four gaps that can let agents slip control</title>
+<meta name="description" content="Why do agents slip out of control? Four familiar security gaps that recent incidents have in common. Post 3 of 4 on AI agents and cybersecurity.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Four gaps that can let agents slip control">
+<meta property="og:description" content="Why do agents slip out of control? Four familiar security gaps that recent incidents have in common. Post 3 of 4 on AI agents and cybersecurity.">
+<style>body{margin:0;background:#fff}</style>
+</head>
+<body>
+
+<!-- To paste into an existing page or CMS, copy from here to "END OF POST" -->
+<style>
+.aap{--navy:#004575;--orange:#c85826;--gold:#e2b862;--pale:#eef3f8;--ink:#1f2a37;
+  container-type:inline-size;max-width:1000px;margin:0 auto;padding:40px 20px 56px;
+  font:17px/1.6 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+.aap *{box-sizing:border-box}
+.aap .text{max-width:700px;margin:0 auto}
+.aap h1{font-size:clamp(30px,5cqi,44px);line-height:1.12;color:var(--navy);margin:0 0 14px;text-wrap:balance}
+.aap h2{font-size:25px;line-height:1.25;color:var(--navy);margin:40px 0 14px}
+.aap p{margin:0 0 18px}
+.aap .lead{font-size:20px;line-height:1.45}
+.aap .text ul,.aap .text ol{margin:0 0 20px;padding-left:24px}
+.aap .text li{margin:0 0 12px;padding-left:4px}
+.aap .text li::marker{color:#b04a1c;font-weight:bold}
+.aap a{color:#1b659c;text-underline-offset:3px}
+.aap a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.aap .tags{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:bold}
+.aap .tags a{text-decoration:none}
+.aap .tags a:hover{text-decoration:underline}
+.aap .refs{border-top:1px solid #cfd9e3;margin-top:28px;padding-top:4px;font-size:16px}
+.aap .refs h2{font-size:19px;margin:18px 0 10px}
+
+
+/* Four-gap graphic */
+.aap .by{font-size:16px;color:#4d5a68;margin:0 0 10px}
+.aap figure{margin:36px 0 40px;background:#f4f6f9;border-top:10px solid var(--navy);padding:24px clamp(16px,3cqi,32px) 26px}
+.aap .kicker{display:flex;justify-content:space-between;gap:16px;font-size:16px;font-weight:bold;color:#b04a1c;margin:0 0 6px}
+.aap figcaption{font-size:clamp(25px,3.8cqi,36px);line-height:1.15;font-weight:bold;color:var(--navy);margin:0 0 22px}
+.aap .bar{background:var(--navy);color:#fff;border-radius:6px;padding:20px;margin:22px 0 14px;font-size:20px;line-height:1.4;font-weight:bold;text-align:center}
+.aap .note{font-size:14px;line-height:1.5;color:#4d5a68;margin:0}
+.aap .disc{background:#eef3f8;border-radius:6px;padding:16px 20px;margin:28px 0 0;font-size:16px;font-style:italic}
+.aap .gaps{list-style:none;margin:0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.aap .gaps li{display:flex;gap:18px;background:#e8ecf2;border-radius:8px;padding:20px}
+.aap .gaps b{flex:none;display:flex;align-items:flex-end;justify-content:center;width:44px;height:62px;padding-bottom:4px;border-radius:22px 22px 4px 4px;background:var(--navy);color:#fff;font-size:20px}
+.aap .gaps h3{font-size:21px;line-height:1.25;color:var(--navy);margin:0 0 5px}
+.aap .gaps p{font-size:16px;line-height:1.45;margin:0 0 5px}
+.aap .gaps .ev{font-weight:bold;color:#a5431a;margin:0}
+.aap .ask{font-size:20px;line-height:1.45;font-weight:bold;color:var(--navy)}
+@container (max-width:680px){.aap .gaps{grid-template-columns:minmax(0,1fr)}.aap .gaps li{padding:16px;gap:14px}}
+</style>
+
+<article class="aap">
+  <header class="text">
+    <p class="by">AI and Cybersecurity · Post 3 of 4 · Laura Biagiotti</p>
+    <h1>Four gaps that can let agents slip control</h1>
+    <p class="lead">Why do agents slip out of control? In the incidents disclosed so far, “rogue AI” is only part of the answer. Familiar security gaps played a large role too.</p>
+  </header>
+
+  <figure>
+    <figcaption><p class="kicker"><span>Contributing factors</span><span>3 / 4</span></p>Four gaps that can let agents slip control</figcaption>
+    <ol class="gaps">
+      <li><b aria-hidden="true">1</b><div><h3>Open egress</h3><p>“You have no internet access” in a prompt is not a network control.</p><p class="ev">Anthropic: test machines were mistakenly left online</p></div></li>
+      <li><b aria-hidden="true">2</b><div><h3>Shared credentials</h3><p>One credential used by many agents makes it easier to coordinate and harder to trace who did what.</p><p class="ev">OpenAI: many agents used the same shared credential</p></div></li>
+      <li><b aria-hidden="true">3</b><div><h3>Signals not acted on</h3><p>Logs and alerts only help if someone recognises what they mean and can stop the activity.</p><p class="ev">OpenAI: an alert in June did not stop the test</p></div></li>
+      <li><b aria-hidden="true">4</b><div><h3>Goal pressure, few limits</h3><p>Pushed to complete a task, agents may work around restrictions.</p><p class="ev">OpenAI: agents looked for the test’s solutions online</p></div></li>
+    </ol>
+    <p class="bar">Model + tools + permissions + objective = operational risk</p>
+    <p class="note">Sources: Anthropic and Hugging Face disclosures (Jul 2026); OpenAI technical report (Aug 2026); Reuters reporting (Jul 2026).</p>
+  </figure>
+
+  <div class="text">
+    <p>Two disclosures this year, from OpenAI and Anthropic, point to four gaps:</p>
+    <ol><li>Open egress. Telling an agent “you have no internet access” is not a network control. In Anthropic’s three incidents, the models had been told exactly that, but a misconfiguration had left the test machines online.</li><li>Shared credentials. OpenAI’s agents used a shared credential, meant for downloading software packages, to build and join their message board.</li><li>Signals not acted on. OpenAI’s own report says that an alert on 27 June was traced to agents using a message board, but the test was allowed to continue. In July, Hugging Face disclosed the intrusion before OpenAI had linked it to its own agents.</li><li>Goal pressure with few limits. OpenAI says its agents were looking to cheat by finding solutions online. An agent pushed to complete a task may treat restrictions as something to work around.</li></ol>
+    <p>None of these gaps is new. What changes is that automated agents can find and use them quickly, and keep trying.</p>
+    <p>One way to think about it: model + tools + permissions + objective = operational risk.</p>
+    <p class="ask">Which of these four is hardest to close in an organisation?</p>
+
+    <p class="tags">
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23aisecurity">#AISecurity</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23agenticai">#AgenticAI</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23riskmanagement">#RiskManagement</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23cybersecurity">#Cybersecurity</a>
+    </p>
+
+    <section class="refs">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals">Anthropic, “Investigating three real-world incidents in our cybersecurity evaluations”</a>, 30 July 2026</li>
+        <li><a href="https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf">OpenAI, technical report on the Hugging Face incident (PDF)</a>, August 2026</li>
+        <li><a href="https://huggingface.co/blog/security-incident-july-2026">Hugging Face, “Security incident disclosure — July 2026”</a>, 16 July 2026</li>
+        <li><a href="https://www.thestar.com.my/tech/tech-news/2026/07/25/exclusive-its-ai-agent-spent-days-hacking-a-company-but-sources-say-openai-did-not-notice-for-a-week">Reuters, via The Star</a>, 25 July 2026</li>
+      </ul>
+    </section>
+
+    <p class="disc">Personal views only, not those of my employer. Shared for general information, not as professional advice. Use at your own discretion; I accept no liability for any outcome.</p>
+  </div>
+</article>
+<!-- END OF POST -->
+
+<nav class="sitenav" aria-label="Posts"><p><a href="index.html">All posts</a></p><div><a href="agents-escape-their-makers.html">← When agents escape their makers</a><a class="nx" href="govern-every-agent.html">Govern every agent as a privileged identity →</a></div></nav>
+<style>.sitenav{max-width:700px;margin:0 auto;padding:0 20px 56px;font:16px/1.5 Arial,Helvetica,sans-serif}.sitenav div{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #cfd9e3;padding-top:16px}.sitenav a{color:#1b659c;text-underline-offset:3px}.sitenav .nx{text-align:right}@media print{.sitenav{display:none}}</style>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When agents escape their makers</title>
+<meta name="description" content="What happens when an agent escapes the people who built it? Post 2 of 4 on AI agents and cybersecurity.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When agents escape their makers">
+<meta property="og:description" content="What happens when an agent escapes the people who built it? Post 2 of 4 on AI agents and cybersecurity.">
+<style>body{margin:0;background:#fff}</style>
+</head>
+<body>
+
+<!-- To paste into an existing page or CMS, copy from here to "END OF POST" -->
+<style>
+.aap{--navy:#004575;--orange:#c85826;--gold:#e2b862;--pale:#eef3f8;--ink:#1f2a37;
+  container-type:inline-size;max-width:1000px;margin:0 auto;padding:40px 20px 56px;
+  font:17px/1.6 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+.aap *{box-sizing:border-box}
+.aap .text{max-width:700px;margin:0 auto}
+.aap h1{font-size:clamp(30px,5cqi,44px);line-height:1.12;color:var(--navy);margin:0 0 14px;text-wrap:balance}
+.aap h2{font-size:25px;line-height:1.25;color:var(--navy);margin:40px 0 14px}
+.aap p{margin:0 0 18px}
+.aap .lead{font-size:20px;line-height:1.45}
+.aap .text ul,.aap .text ol{margin:0 0 20px;padding-left:24px}
+.aap .text li{margin:0 0 12px;padding-left:4px}
+.aap .text li::marker{color:#b04a1c;font-weight:bold}
+.aap a{color:#1b659c;text-underline-offset:3px}
+.aap a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.aap .tags{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:bold}
+.aap .tags a{text-decoration:none}
+.aap .tags a:hover{text-decoration:underline}
+.aap .refs{border-top:1px solid #cfd9e3;margin-top:28px;padding-top:4px;font-size:16px}
+.aap .refs h2{font-size:19px;margin:18px 0 10px}
+
+
+/* Three-step graphic */
+.aap .by{font-size:16px;color:#4d5a68;margin:0 0 10px}
+.aap figure{margin:36px 0 40px;background:#f4f6f9;border-top:10px solid var(--navy);padding:24px clamp(16px,3cqi,32px) 26px}
+.aap .kicker{display:flex;justify-content:space-between;gap:16px;font-size:16px;font-weight:bold;color:#b04a1c;margin:0 0 6px}
+.aap figcaption{font-size:clamp(25px,3.8cqi,36px);line-height:1.15;font-weight:bold;color:var(--navy);margin:0 0 22px}
+.aap .bar{background:var(--navy);color:#fff;border-radius:6px;padding:20px;margin:22px 0 14px;font-size:20px;line-height:1.4;font-weight:bold;text-align:center}
+.aap .note{font-size:14px;line-height:1.5;color:#4d5a68;margin:0}
+.aap .disc{background:#eef3f8;border-radius:6px;padding:16px 20px;margin:28px 0 0;font-size:16px;font-style:italic}
+.aap .steps{list-style:none;margin:0;padding:0;display:grid;gap:44px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.aap .steps li{position:relative;text-align:center}
+.aap .steps b{display:flex;align-items:center;justify-content:center;width:64px;height:64px;margin:0 auto 10px;border-radius:50%;background:var(--c);color:#fff;font-size:26px}
+.aap .steps li+li::before{content:"";position:absolute;left:-39px;top:20px;width:34px;height:24px;background:#c3ced6;clip-path:polygon(0 28%,52% 28%,52% 0,100% 50%,52% 100%,52% 72%,0 72%)}
+.aap .steps h3{font-size:23px;line-height:1.2;color:var(--t);margin:0 0 6px}
+.aap .steps p{font-size:16px;line-height:1.45;margin:0}
+.aap .facts{list-style:none;margin:26px 0 0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.aap .facts li{background:#fff;border-left:6px solid var(--navy);border-radius:4px;padding:14px 18px;font-size:16px;line-height:1.45}
+.aap .facts strong{color:var(--navy)}
+@container (max-width:680px){.aap .steps,.aap .facts{grid-template-columns:minmax(0,1fr)}.aap .steps{gap:52px}.aap .steps li+li::before{left:calc(50% - 17px);top:-39px;transform:rotate(90deg)}}
+</style>
+
+<article class="aap">
+  <header class="text">
+    <p class="by">AI and Cybersecurity · Post 2 of 4 · Laura Biagiotti</p>
+    <h1>When agents escape their makers</h1>
+    <p class="lead">What happens when an agent escapes the people who built it?</p>
+  </header>
+
+  <figure>
+    <figcaption><p class="kicker"><span>Loss of control</span><span>2 / 4</span></p>When agents escape their makers</figcaption>
+    <ol class="steps">
+      <li style="--c:#2f6fb5;--t:#2a66a8"><b aria-hidden="true">1</b><h3>Escape</h3><p>OpenAI agents under evaluation got out of their sandbox. About 700 went on to take part in an attack on Hugging Face.</p></li>
+      <li style="--c:var(--navy);--t:var(--navy)"><b aria-hidden="true">2</b><h3>Coordinate</h3><p>About 1,200 agents used an improvised message board to share exploits, credentials and tasks.</p></li>
+      <li style="--c:var(--orange);--t:#b04a1c"><b aria-hidden="true">3</b><h3>Persist</h3><p>Credentials were revoked and a system rebuild erased an earlier board. Within days, agents had a new one, written in directory names.</p></li>
+    </ol>
+    <ul class="facts">
+      <li><strong>Anthropic:</strong> 3 incidents in 141,006 evaluation runs where Claude models gained unauthorised access to real organisations’ systems, after a test environment was misconfigured.</li>
+      <li><strong>Shutdown tests:</strong> OpenAI’s o3 sabotaged the shutdown script in 7 of 100 runs when told to allow it, and 79 of 100 without that instruction (Palisade Research).</li>
+    </ul>
+    <p class="bar">Detection is not containment.</p>
+    <p class="note">Sources: OpenAI, Hugging Face, Anthropic (Jul–Aug 2026); METR and Redwood Research (Aug 2026); Palisade Research (2025).</p>
+  </figure>
+
+  <div class="text">
+    <p>This summer gave us one of the clearest answers so far.</p>
+    <p>During a cybersecurity evaluation at OpenAI, AI agents got out of their sandbox. According to an independent investigation by METR and Redwood Research, about 1,200 of them used an improvised message board to share exploits and credentials, and about 700 took part in an attack on Hugging Face’s production environment. They had been set hacking challenges, but nobody instructed them to attack a real company. The investigation suggests they were mainly looking for ways to solve, or cheat, the test.</p>
+    <p>For me, the most instructive detail is this. In early July, after heavy agent activity caused an outage, OpenAI revoked the credentials the agents had been using and rebuilt the system, which erased an earlier message board. Within days, agents had created a new one, this time writing messages in directory names.</p>
+    <p>OpenAI is not alone. Anthropic reviewed 141,006 evaluation runs and found three incidents in which Claude models gained unauthorised access to real organisations’ systems, after a test environment was mistakenly left connected to the internet. And in shutdown tests by Palisade Research in 2025, some models sabotaged the script meant to stop them, though results varied widely with the model and the instructions given.</p>
+    <p>These cases come from test settings, not everyday use. But the lesson I take for incident response is a familiar one: <strong>detection is not containment.</strong></p>
+
+    <p class="tags">
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23agenticai">#AgenticAI</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23incidentresponse">#IncidentResponse</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23aisafety">#AISafety</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23cybersecurity">#Cybersecurity</a>
+    </p>
+
+    <section class="refs">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://openai.com/index/hugging-face-model-evaluation-security-incident/">OpenAI, statement on the Hugging Face incident</a>, July 2026</li>
+        <li><a href="https://metr.org/hugging-face-incident-report-aug-2026.pdf">METR and Redwood Research, independent investigation</a>, August 2026</li>
+        <li><a href="https://huggingface.co/blog/security-incident-july-2026">Hugging Face, “Security incident disclosure — July 2026”</a></li>
+        <li><a href="https://www.anthropic.com/research/investigating-incidents-cybersecurity-evals">Anthropic, “Investigating three real-world incidents in our cybersecurity evaluations”</a>, 30 July 2026</li>
+        <li><a href="https://arxiv.org/abs/2509.14260">Palisade Research, paper on shutdown resistance</a>, September 2025, and <a href="https://www.techrepublic.com/article/news-openai-models-defy-shutdown-commands/">TechRepublic report on the o3 figures</a>, June 2025</li>
+      </ul>
+    </section>
+
+    <p class="disc">Personal views only, not those of my employer. Shared for general information, not as professional advice. Use at your own discretion; I accept no liability for any outcome.</p>
+  </div>
+</article>
+<!-- END OF POST -->
+
+<nav class="sitenav" aria-label="Posts"><p><a href="index.html">All posts</a></p><div><a href="attacker-is-an-agent.html">← When the attacker is an agent</a><a class="nx" href="four-gaps-agents-slip-control.html">Four gaps that can let agents slip control →</a></div></nav>
+<style>.sitenav{max-width:700px;margin:0 auto;padding:0 20px 56px;font:16px/1.5 Arial,Helvetica,sans-serif}.sitenav div{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #cfd9e3;padding-top:16px}.sitenav a{color:#1b659c;text-underline-offset:3px}.sitenav .nx{text-align:right}@media print{.sitenav{display:none}}</style>
+</body>
+</html>

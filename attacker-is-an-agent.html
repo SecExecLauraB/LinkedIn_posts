@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the attacker is an agent</title>
+<meta name="description" content="Two disclosed cases show how much of an intrusion AI agents can now carry out. Post 1 of 4 on AI agents and cybersecurity.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="When the attacker is an agent">
+<meta property="og:description" content="Two disclosed cases show how much of an intrusion AI agents can now carry out. Post 1 of 4 on AI agents and cybersecurity.">
+<style>body{margin:0;background:#fff}</style>
+</head>
+<body>
+
+<!-- To paste into an existing page or CMS, copy from here to "END OF POST" -->
+<style>
+.aap{--navy:#004575;--orange:#c85826;--gold:#e2b862;--pale:#eef3f8;--ink:#1f2a37;
+  container-type:inline-size;max-width:1000px;margin:0 auto;padding:40px 20px 56px;
+  font:17px/1.6 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+.aap *{box-sizing:border-box}
+.aap .text{max-width:700px;margin:0 auto}
+.aap h1{font-size:clamp(30px,5cqi,44px);line-height:1.12;color:var(--navy);margin:0 0 14px;text-wrap:balance}
+.aap h2{font-size:25px;line-height:1.25;color:var(--navy);margin:40px 0 14px}
+.aap p{margin:0 0 18px}
+.aap .lead{font-size:20px;line-height:1.45}
+.aap .text ul,.aap .text ol{margin:0 0 20px;padding-left:24px}
+.aap .text li{margin:0 0 12px;padding-left:4px}
+.aap .text li::marker{color:#b04a1c;font-weight:bold}
+.aap a{color:#1b659c;text-underline-offset:3px}
+.aap a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.aap .tags{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:bold}
+.aap .tags a{text-decoration:none}
+.aap .tags a:hover{text-decoration:underline}
+.aap .refs{border-top:1px solid #cfd9e3;margin-top:28px;padding-top:4px;font-size:16px}
+.aap .refs h2{font-size:19px;margin:18px 0 10px}
+
+
+/* Three-number graphic */
+.aap .by{font-size:16px;color:#4d5a68;margin:0 0 10px}
+.aap figure{margin:36px 0 40px;background:#f4f6f9;border-top:10px solid var(--navy);padding:24px clamp(16px,3cqi,32px) 26px}
+.aap .kicker{display:flex;justify-content:space-between;gap:16px;font-size:16px;font-weight:bold;color:#b04a1c;margin:0 0 6px}
+.aap figcaption{font-size:clamp(25px,3.8cqi,36px);line-height:1.15;font-weight:bold;color:var(--navy);margin:0 0 22px}
+.aap .stats{list-style:none;margin:0;padding:0;display:grid;gap:18px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.aap .stats li{background:#fff;border-top:6px solid #3f7cc0;border-radius:6px;padding:18px 20px 20px}
+.aap .stats li.x{border-color:var(--orange)}
+.aap .num{display:block;font-size:clamp(38px,5.2cqi,50px);line-height:1.1;color:var(--navy);white-space:nowrap}
+.aap .x .num{color:#b04a1c}
+.aap .stats h3{font-size:18px;line-height:1.3;color:var(--ink);margin:10px 0 6px}
+.aap .stats p{font-size:16px;line-height:1.45;margin:0;color:#4d5a68}
+.aap .bar{background:var(--navy);color:#fff;border-radius:6px;padding:20px;margin:22px 0 14px;font-size:20px;line-height:1.4;font-weight:bold;text-align:center}
+.aap .note{font-size:14px;line-height:1.5;color:#4d5a68;margin:0}
+.aap .ask{font-size:20px;line-height:1.45;font-weight:bold;color:var(--navy)}
+.aap .disc{background:#eef3f8;border-radius:6px;padding:16px 20px;margin:28px 0 0;font-size:16px;font-style:italic}
+@container (max-width:680px){.aap .stats{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<article class="aap">
+  <header class="text">
+    <p class="by">AI and Cybersecurity · Post 1 of 4 · Laura Biagiotti</p>
+    <h1>When the attacker is an agent</h1>
+    <p class="lead">The attacker may no longer need to sit at the keyboard for most of an intrusion.</p>
+  </header>
+
+  <figure>
+    <figcaption><p class="kicker"><span>Offensive capability</span><span>1 / 4</span></p>When the attacker is an agent</figcaption>
+    <ul class="stats">
+      <li><b class="num">80–90%</b><h3>of the campaign carried out by AI</h3><p>Anthropic’s estimate for a state-sponsored espionage campaign that misused its Claude Code tool.</p></li>
+      <li><b class="num">4–6</b><h3>critical human decision points per campaign</h3><p>Also Anthropic’s estimate. People chose the targets and reviewed key steps.</p></li>
+      <li class="x"><b class="num">17,000+</b><h3>actions logged, run by agents</h3><p>Hugging Face intrusion, July 2026. OpenAI later confirmed the agents were its own models, under internal testing.</p></li>
+    </ul>
+    <p class="bar">Little human input. Many agents. Machine speed.</p>
+    <p class="note">Figures are as reported by the companies involved. Sources: Anthropic (GTG-1002, Nov 2025); Hugging Face (Jul 2026); OpenAI (Jul 2026).</p>
+  </figure>
+
+  <div class="text">
+    <p>In November 2025, Anthropic disclosed a state-sponsored espionage campaign that had misused its Claude Code tool. It estimated that AI carried out 80–90% of the campaign, including reconnaissance, exploitation, credential theft and exfiltration, with people stepping in at perhaps 4–6 critical decision points. About thirty organisations were targeted, and a small number were compromised. Anthropic also noted limits: the AI sometimes invented credentials or overstated its findings.</p>
+    <p>In July 2026, Hugging Face disclosed an intrusion run end to end by an autonomous agent system, with more than 17,000 logged actions across short-lived sandboxes. Days later, OpenAI confirmed that the agents were its own models, which had got out of an internal security evaluation. No criminal group or state was behind it.</p>
+    <p>The two cases are very different: one was a deliberate attack, the other a test that got out of control. What they share is pace and scale, with little human input. The techniques themselves are largely familiar.</p>
+    <p>This is post 1 of 4 on AI agents: what they can do offensively, how they can get beyond the control of the people who launch them, and the controls we need to govern our own.</p>
+    <p class="ask">How can a SOC be ready to detect an attacker working at machine speed?</p>
+
+    <p class="tags">
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23cybersecurity">#Cybersecurity</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23agenticai">#AgenticAI</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23aisecurity">#AISecurity</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23ciso">#CISO</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23threatintelligence">#ThreatIntelligence</a>
+    </p>
+
+    <section class="refs">
+      <h2>Sources</h2>
+      <ul>
+        <li><a href="https://www.anthropic.com/news/disrupting-AI-espionage">Anthropic, “Disrupting the first reported AI-orchestrated cyber espionage campaign”</a>, 13 November 2025</li>
+        <li><a href="https://huggingface.co/blog/security-incident-july-2026">Hugging Face, “Security incident disclosure — July 2026”</a>, 16 July 2026</li>
+        <li><a href="https://www.incibe.es/en/incibe-cert/publications/cybersecurity-highlights/security-incident-involving-openais-ai-agents-targeting-hugging-face">INCIBE-CERT, summary of the incident and OpenAI’s confirmation</a></li>
+      </ul>
+    </section>
+
+    <p class="disc">Personal views only, not those of my employer. Shared for general information, not as professional advice. Use at your own discretion; I accept no liability for any outcome.</p>
+  </div>
+</article>
+<!-- END OF POST -->
+
+<nav class="sitenav" aria-label="Posts"><p><a href="index.html">All posts</a></p><div><span></span><a class="nx" href="agents-escape-their-makers.html">When agents escape their makers →</a></div></nav>
+<style>.sitenav{max-width:700px;margin:0 auto;padding:0 20px 56px;font:16px/1.5 Arial,Helvetica,sans-serif}.sitenav div{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #cfd9e3;padding-top:16px}.sitenav a{color:#1b659c;text-underline-offset:3px}.sitenav .nx{text-align:right}@media print{.sitenav{display:none}}</style>
+</body>
+</html>

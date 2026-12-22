@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARTEX: a pen-test tool misused for automated attacks</title>
+<meta name="description" content="ARTEX is an open-source penetration-testing framework that attackers have misused to automate intrusions. What has been reported, and why it matters.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ARTEX: a pen-test tool misused for automated attacks">
+<meta property="og:description" content="ARTEX is an open-source penetration-testing framework that attackers have misused to automate intrusions. What has been reported, and why it matters.">
+<style>body{margin:0;background:#fff}</style>
+</head>
+<body>
+
+<!-- To paste into an existing page or CMS, copy from here to "END OF POST" -->
+<style>
+.aap{--navy:#004575;--orange:#c85826;--gold:#e2b862;--pale:#eef3f8;--ink:#1f2a37;
+  container-type:inline-size;max-width:1000px;margin:0 auto;padding:40px 20px 56px;
+  font:17px/1.6 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+.aap *{box-sizing:border-box}
+.aap .text{max-width:700px;margin:0 auto}
+.aap h1{font-size:clamp(30px,5cqi,44px);line-height:1.12;color:var(--navy);margin:0 0 14px;text-wrap:balance}
+.aap h2{font-size:25px;line-height:1.25;color:var(--navy);margin:40px 0 14px}
+.aap p{margin:0 0 18px}
+.aap .lead{font-size:20px;line-height:1.45}
+.aap .text ul,.aap .text ol{margin:0 0 20px;padding-left:24px}
+.aap .text li{margin:0 0 12px;padding-left:4px}
+.aap .text li::marker{color:#b04a1c;font-weight:bold}
+.aap a{color:#1b659c;text-underline-offset:3px}
+.aap a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.aap .tags{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:bold}
+.aap .tags a{text-decoration:none}
+.aap .tags a:hover{text-decoration:underline}
+.aap .refs{border-top:1px solid #cfd9e3;margin-top:28px;padding-top:4px;font-size:16px}
+.aap .refs h2{font-size:19px;margin:18px 0 10px}
+
+
+/* ARTEX graphic */
+.aap figure{margin:36px 0 40px}
+.aap figcaption{font-size:clamp(23px,3.2cqi,30px);line-height:1.2;font-weight:bold;color:var(--navy);margin:0 0 10px}
+.aap .sub{font-size:clamp(17px,2.2cqi,20px);line-height:1.45;margin:0 0 24px}
+.aap .stats,.aap .diff{list-style:none;margin:0;padding:0;display:grid;gap:20px}
+.aap .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.aap .stats li{background:var(--pale);border-left:7px solid var(--orange);border-radius:0 10px 10px 0;padding:16px 18px 18px}
+.aap .num{display:block;font-size:30px;line-height:1.15;color:#b04a1c}
+.aap .stats h3{font-size:17px;line-height:1.3;color:var(--navy);margin:8px 0 4px}
+.aap .stats p,.aap .diff p{font-size:16px;line-height:1.45;margin:0}
+.aap .what{font-size:18px;font-weight:bold;color:#b04a1c;margin:28px 0 14px}
+.aap .diff{grid-template-columns:repeat(4,minmax(0,1fr))}
+.aap .diff li{border-left:3px solid #b9c5d2;padding-left:14px}
+.aap .diff h4{font-size:17px;line-height:1.3;color:var(--ink);margin:0 0 4px}
+.aap .diff p{color:#4d5a68}
+.aap .bar{background:var(--navy);color:#fff;border-radius:6px;padding:18px 20px;margin:28px 0 14px;font-size:18px;line-height:1.45;font-weight:bold}
+.aap .note{font-size:14px;line-height:1.5;color:#4d5a68;margin:0}
+@container (max-width:760px){.aap .diff{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (max-width:640px){.aap .stats{grid-template-columns:minmax(0,1fr);gap:14px}}
+@container (max-width:440px){.aap .diff{grid-template-columns:minmax(0,1fr)}}
+</style>
+
+<article class="aap">
+  <header class="text">
+    <h1>ARTEX: a pen-test tool misused for automated attacks</h1>
+    <p class="lead">Sign-in attempts against more than 2,250 organisations. That is what Microsoft reported from a campaign by a China-aligned group using ARTEX, an open-source AI framework.</p>
+  </header>
+
+  <div class="text">
+    <p>In my last post I suggested it was time to move on from asking whether AI can do offensive security. ARTEX is one of the clearest examples so far of why.</p>
+    <p>ARTEX is an open-source framework that chains AI agents to carry out the main stages of an intrusion, including reconnaissance, exploitation, privilege escalation and data theft, with minimal human interaction beyond setting the objective. It was published on GitHub in July as a penetration-testing tool. According to the FBI, attackers have been using it since at least August. The developer made the repository unavailable in October, but copies and forks remain in circulation. The FBI issued a FLASH advisory on 13 November.</p>
+  </div>
+
+  <figure>
+    <figcaption>ARTEX: a pen-test tool misused for automated attacks</figcaption>
+    <p class="sub">An open-source framework that chains AI agents across the stages of an intrusion, with minimal human interaction beyond setting the objective.</p>
+    <ul class="stats">
+      <li><b class="num">&lt; 3 hrs</b><h3>Speed</h3><p>From initial targeting to privileged access, in some intrusions</p></li>
+      <li><b class="num">2,250+</b><h3>Scale</h3><p>Organisations targeted with automated sign-in attempts in one campaign</p></li>
+      <li><b class="num">Lower skill bar</b><h3>Accessibility</h3><p>Usable with minimal technical expertise, according to the FBI</p></li>
+    </ul>
+    <p class="what">What makes it different</p>
+    <ul class="diff">
+      <li><h4>Autonomous</h4><p>Multi-agent planner–worker design, built to self-correct and keep pursuing the goal.</p></li>
+      <li><h4>Model-agnostic</h4><p>No model of its own: calls external LLMs via API, often DeepSeek.</p></li>
+      <li><h4>Hard to contain</h4><p>Published Jul 2026, repo pulled 8 Oct; forks and “ARTEX PRO” persist.</p></li>
+      <li><h4>Already misused</h4><p>By state-aligned and criminal actors, according to public reporting; FBI FLASH, 13 Nov 2026.</p></li>
+    </ul>
+    <p class="bar">The uncomfortable part: public reporting points mainly to weaknesses we already know about, exploited faster than many defenders can respond.</p>
+    <p class="note">Figures from FBI FLASH-20261113-001 and Microsoft / CrowdStrike reporting. The 2,250 figure counts organisations targeted, not confirmed compromises. Capability claims are vendor-stated and context-dependent.</p>
+  </figure>
+
+  <div class="text">
+    <p>Three points help explain why this matters:</p>
+    <ul><li>Speed: in some intrusions, attackers went from initial targeting to privileged access in under three hours.</li><li>Scale: Microsoft reported sign-in attempts against more than 2,250 organisations in a single campaign. These are attempts, not confirmed compromises, and the campaign relied on credentials stolen from a supplier.</li><li>Accessibility: the FBI warns that the framework lets people with minimal technical expertise run complex campaigns.</li></ul>
+    <p>For those of us who run security, the uncomfortable part is that public reporting points mainly to weaknesses we already know about: weak authentication, exposed and forgotten systems, over-permissioned cloud and third-party integrations. What changes is the speed at which they can be exploited.</p>
+    <p>To me, that is the real message. Attackers do not necessarily need new techniques if they can automate the existing ones. It makes the fundamentals more urgent, not less.</p>
+    <p>In the next post I’ll look at the defensive side, and at why getting the basics right still matters.</p>
+
+    <p class="tags">
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23cybersecurity">#Cybersecurity</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23ai">#AI</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23ciso">#CISO</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23artex">#ARTEX</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23threatintelligence">#ThreatIntelligence</a>
+    </p>
+
+    <section class="refs">
+      <h2>Sources</h2>
+      <p><a href="https://www.ic3.gov/CSA/2026/261113.pdf">FBI FLASH advisory 20261113-001</a>; Microsoft Threat Intelligence; CrowdStrike.</p>
+    </section>
+  </div>
+</article>
+<!-- END OF POST -->
+
+<nav class="sitenav" aria-label="Posts"><p><a href="index.html">All posts</a></p><div><a href="ai-models-that-can-hack.html">← A year of AI models that can hack</a><a class="nx" href="artex-resilience.html">Building resilience against ARTEX-style attacks →</a></div></nav>
+<style>.sitenav{max-width:700px;margin:0 auto;padding:0 20px 56px;font:16px/1.5 Arial,Helvetica,sans-serif}.sitenav div{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #cfd9e3;padding-top:16px}.sitenav a{color:#1b659c;text-underline-offset:3px}.sitenav .nx{text-align:right}@media print{.sitenav{display:none}}</style>
+</body>
+</html>

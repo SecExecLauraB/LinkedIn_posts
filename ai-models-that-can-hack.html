@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A year of AI models that can hack</title>
+<meta name="description" content="From Claude Mythos in April 2026 to the FBI FLASH advisory on ARTEX in November: a timeline of AI models with reported cyber capability, and what it may mean for defenders.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="A year of AI models that can hack">
+<meta property="og:description" content="I’ve spent 18 years in this field, and I’ve never seen a capability curve bend this fast.">
+<style>body{margin:0;background:#fff}</style>
+</head>
+<body>
+
+<!-- To paste into an existing page or CMS, copy from here to "END OF POST" -->
+<style>
+.aap{--navy:#004575;--orange:#c85826;--gold:#e2b862;--pale:#eef3f8;--ink:#1f2a37;
+  container-type:inline-size;max-width:1000px;margin:0 auto;padding:40px 20px 56px;
+  font:17px/1.6 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+.aap *{box-sizing:border-box}
+.aap .text{max-width:700px;margin:0 auto}
+.aap h1{font-size:clamp(30px,5cqi,44px);line-height:1.12;color:var(--navy);margin:0 0 14px;text-wrap:balance}
+.aap h2{font-size:25px;line-height:1.25;color:var(--navy);margin:40px 0 14px}
+.aap p{margin:0 0 18px}
+.aap .lead{font-size:20px;line-height:1.45}
+.aap .text ul,.aap .text ol{margin:0 0 20px;padding-left:24px}
+.aap .text li{margin:0 0 12px;padding-left:4px}
+.aap .text li::marker{color:#b04a1c;font-weight:bold}
+.aap a{color:#1b659c;text-underline-offset:3px}
+.aap a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.aap .tags{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:bold}
+.aap .tags a{text-decoration:none}
+.aap .tags a:hover{text-decoration:underline}
+.aap .refs{border-top:1px solid #cfd9e3;margin-top:28px;padding-top:4px;font-size:16px}
+.aap .refs h2{font-size:19px;margin:18px 0 10px}
+
+
+/* Year timeline graphic */
+.aap figure{margin:36px 0 40px}
+.aap figcaption{font-size:clamp(23px,3.4cqi,32px);line-height:1.2;color:var(--navy);margin:0 0 10px}
+.aap .sub{font-size:clamp(17px,2.2cqi,20px);line-height:1.45;margin:0 0 26px}
+.aap .yr{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(9,minmax(0,1fr));grid-template-rows:auto auto}
+.aap .yr li{--c:var(--navy);--t:var(--navy);position:relative;text-align:center;padding:0 8px 40px;grid-row:1;align-self:end}
+.aap .yr li:nth-child(even){grid-row:2;align-self:start;padding:40px 8px 0}
+.aap .yr li.x{--c:var(--orange);--t:#b04a1c}
+.aap .yr li:nth-child(1){grid-column:1/span 2}
+.aap .yr li:nth-child(2){grid-column:2/span 2}
+.aap .yr li:nth-child(3){grid-column:3/span 2}
+.aap .yr li:nth-child(4){grid-column:4/span 2}
+.aap .yr li:nth-child(5){grid-column:5/span 2}
+.aap .yr li:nth-child(6){grid-column:6/span 2}
+.aap .yr li:nth-child(7){grid-column:7/span 2}
+.aap .yr li:nth-child(8){grid-column:8/span 2}
+.aap .yr li::before{content:"";position:absolute;left:0;right:0;bottom:-1px;height:2px;background:#b9c5d2}
+.aap .yr li:nth-child(even)::before{bottom:auto;top:-1px}
+.aap .yr li::after{content:"";position:absolute;z-index:1;left:calc(50% - 8px);bottom:-8px;width:16px;height:16px;border-radius:50%;background:var(--c)}
+.aap .yr li:nth-child(even)::after{bottom:auto;top:-8px}
+.aap .yr time{display:block;font-size:14px;line-height:1.3;font-weight:bold;color:var(--t)}
+.aap .yr h3{font-size:18px;line-height:1.25;color:var(--ink);margin:3px 0 4px}
+.aap .yr p{font-size:16px;line-height:1.4;margin:0;color:#4d5a68}
+.aap .key{list-style:none;margin:30px 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:8px 32px;font-size:16px;line-height:1.4}
+.aap .key li{display:flex;gap:10px}
+.aap .key li::before{content:"";flex:none;width:14px;height:14px;margin-top:4px;border-radius:50%;background:var(--navy)}
+.aap .key li.x::before{background:var(--orange)}
+.aap .note{font-size:14px;line-height:1.5;color:#4d5a68;margin:0}
+@container (max-width:860px){
+  .aap .yr{display:block}
+  .aap .yr li,.aap .yr li:nth-child(even){text-align:left;padding:0 0 22px 34px}
+  .aap .yr li::before,.aap .yr li:nth-child(even)::before{left:7px;right:auto;top:9px;bottom:-9px;width:2px;height:auto}
+  .aap .yr li:last-child::before{display:none}
+  .aap .yr li::after,.aap .yr li:nth-child(even)::after{left:0;top:1px;bottom:auto}
+}
+</style>
+
+<article class="aap">
+  <header class="text">
+    <h1>A year of AI models that can hack</h1>
+    <p class="lead">I’ve spent 18 years in this field, and I’ve never seen a capability curve bend this fast.</p>
+  </header>
+
+  <figure>
+    <figcaption>A year of AI models that can hack</figcaption>
+    <p class="sub">Since April 2026, several AI models with reported offensive-security capability have been announced or released. In parallel, ARTEX, an open-source penetration-testing framework, has been misused to automate attacks.</p>
+    <ol class="yr">
+      <li><time datetime="2026-04">Apr 2026</time><h3>Claude Mythos Preview</h3><p>Anthropic · reports thousands of flaws found</p></li>
+      <li><time datetime="2026-07">Jul 2026</time><h3>Gemini 3.5 Flash Cyber</h3><p>Google · designed to find &amp; patch flaws</p></li>
+      <li><time datetime="2026-07">Jul 2026</time><h3>Kimi K3</h3><p>Moonshot (CN) · open weights</p></li>
+      <li class="x"><time datetime="2026-07">Jul 2026</time><h3>ARTEX published</h3><p>Open-source autonomous pentest framework</p></li>
+      <li><time datetime="2026-08">Aug 2026</time><h3>GLM-5.3</h3><p>Z.ai (CN) · reports strong cyber benchmark results</p></li>
+      <li><time datetime="2026-09">Sep 2026</time><h3>GPT-6 Astra</h3><p>First rated “Critical” under OpenAI’s own framework</p></li>
+      <li class="x"><time datetime="2026-10">Oct 2026</time><h3>ARTEX repo pulled</h3><p>Used in real attacks since at least August</p></li>
+      <li class="x"><time datetime="2026-11">Nov 2026</time><h3>FBI FLASH advisory</h3><p>Warns of ARTEX misuse against organisations</p></li>
+    </ol>
+    <ul class="key">
+      <li><span>AI models with cyber capability (defensive / dual-use)</span></li>
+      <li class="x"><span>ARTEX: a penetration-testing tool misused by attackers</span></li>
+    </ul>
+    <p class="note">Dates are public announcement, release or disclosure dates. Capabilities are largely as reported by the developers, come from different benchmarks and are not comparable across models. Sources: Anthropic, OpenAI, Google DeepMind, Z.ai, Moonshot, FBI FLASH-20261113-001.</p>
+  </figure>
+
+  <div class="text">
+    <p>Look at 2026. In April, Anthropic reported that Claude Mythos Preview had identified thousands of previously unknown software flaws. In September, GPT-6 Astra became the first model that OpenAI rated “Critical” for cyber capability under its own Preparedness Framework: according to the company, with the right tools and access it can find unknown flaws and develop ways to exploit them. In between, Google, <a href="https://z.ai">Z.ai</a> and Moonshot announced models reported to find, and in some cases patch, vulnerabilities. Access to some is restricted. Others are open-weight models, whose safeguards can be modified or removed once the weights are published.</p>
+    <p>So perhaps it is time to move on from a question we’ve been asking for two years: “Can AI do offensive security?” The evidence so far suggests that it can, to a degree that varies by model and task, and that it is improving quickly. Part of that capability is now openly available. Many of these results come from the developers themselves or from controlled tests, so they may not translate directly to real environments.</p>
+    <p>Here’s the question I’m asking my peers instead: <strong>what happens when someone stops using these models one prompt at a time, wires them together, and points them at a target with little or no human involvement?</strong></p>
+    <p>We are already seeing early examples. I’ll look at them in the next post.</p>
+
+    <p class="tags">
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23cybersecurity">#Cybersecurity</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23ai">#AI</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23ciso">#CISO</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23threatintelligence">#ThreatIntelligence</a>
+    </p>
+
+    <section class="refs">
+      <h2>Sources</h2>
+      <p>Anthropic, OpenAI, Google DeepMind, <strong>NIST CAISSI</strong> (<a href="https://www.nist.gov/caissi">Center for Advancing Innovation and Standards for Super Intelligence</a>, formerly CAISI), UK AISI (AI Security Institute), Z.ai, Moonshot, FBI FLASH-20261113-001.</p>
+    </section>
+  </div>
+</article>
+<!-- END OF POST -->
+
+<nav class="sitenav" aria-label="Posts"><p><a href="index.html">All posts</a></p><div><a href="same-ai-two-playbooks.html">← Same AI. Two playbooks</a><a class="nx" href="artex-pen-test-tool.html">ARTEX: a pen-test tool misused for automated attacks →</a></div></nav>
+<style>.sitenav{max-width:700px;margin:0 auto;padding:0 20px 56px;font:16px/1.5 Arial,Helvetica,sans-serif}.sitenav div{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #cfd9e3;padding-top:16px}.sitenav a{color:#1b659c;text-underline-offset:3px}.sitenav .nx{text-align:right}@media print{.sitenav{display:none}}</style>
+</body>
+</html>

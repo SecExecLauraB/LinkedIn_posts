@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARTEX AI Framework — Prevention &amp; Mitigation Checklist</title>
+<meta name="description" content="Measures to counter the offensive capabilities of the ARTEX framework, consolidated from FBI and CERT-EU guidance.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="ARTEX AI Framework — Prevention &amp; Mitigation Checklist">
+<meta property="og:description" content="Measures to counter the offensive capabilities of the ARTEX framework, consolidated from FBI and CERT-EU guidance.">
+<style>body{margin:0;background:#fff}</style>
+</head>
+<body>
+
+<!-- To paste into an existing page or CMS, copy from here to "END OF POST" -->
+<style>
+.aap{--navy:#004575;--orange:#c85826;--gold:#e2b862;--pale:#eef3f8;--ink:#1f2a37;
+  container-type:inline-size;max-width:1000px;margin:0 auto;padding:40px 20px 56px;
+  font:17px/1.6 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+.aap *{box-sizing:border-box}
+.aap .text{max-width:700px;margin:0 auto}
+.aap h1{font-size:clamp(30px,5cqi,44px);line-height:1.12;color:var(--navy);margin:0 0 14px;text-wrap:balance}
+.aap h2{font-size:25px;line-height:1.25;color:var(--navy);margin:40px 0 14px}
+.aap p{margin:0 0 18px}
+.aap .lead{font-size:20px;line-height:1.45}
+.aap .text ul,.aap .text ol{margin:0 0 20px;padding-left:24px}
+.aap .text li{margin:0 0 12px;padding-left:4px}
+.aap .text li::marker{color:#b04a1c;font-weight:bold}
+.aap a{color:#1b659c;text-underline-offset:3px}
+.aap a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.aap .tags{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:bold}
+.aap .tags a{text-decoration:none}
+.aap .tags a:hover{text-decoration:underline}
+.aap .refs{border-top:1px solid #cfd9e3;margin-top:28px;padding-top:4px;font-size:16px}
+.aap .refs h2{font-size:19px;margin:18px 0 10px}
+
+
+/* Checklist */
+.aap .text.wide{max-width:800px}
+.aap .by{font-size:16px;color:#4d5a68;margin:0 0 10px}
+.aap .tagline{font-size:18px;font-style:italic;color:#4d5a68;border-bottom:3px solid var(--navy);padding-bottom:16px;margin:0 0 20px}
+.aap .prio{background:var(--navy);color:#fff;border-radius:6px;padding:18px 20px;font-size:18px;line-height:1.45;font-weight:bold;margin:24px 0 0}
+.aap section h2{font-size:22px;margin:34px 0 10px}
+.aap .text .chk{list-style:none;padding:0;margin:0}
+.aap .text .chk li{margin:0;padding:0;border-bottom:1px solid #dde5ec}
+.aap .chk label{display:flex;gap:14px;padding:11px 0;cursor:pointer;line-height:1.5}
+.aap .chk input{flex:none;width:20px;height:20px;margin:3px 0 0;accent-color:var(--navy);cursor:pointer}
+.aap .chk input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.aap .tag{font-size:14px;font-weight:bold;color:#4d5a68;white-space:nowrap}
+.aap .disc{background:var(--pale);border-radius:6px;padding:16px 20px;margin:36px 0 0;font-size:16px;font-style:italic}
+@media print{.aap{max-width:none;padding:0;font-size:11pt}.aap .chk li{break-inside:avoid}.aap section h2{break-after:avoid}.aap .prio{background:none;color:var(--navy);padding:0}}
+</style>
+
+<article class="aap">
+  <div class="text wide">
+    <p class="by">Laura Biagiotti – 25 November 2026, updated 22 December 2026</p>
+    <h1>ARTEX AI Framework — Prevention &amp; Mitigation Checklist</h1>
+    <p class="tagline">Measures to counter the offensive capabilities of the ARTEX framework</p>
+    <p>Consolidated from <strong><a href="https://www.ic3.gov/CSA/2026/261113.pdf">FBI FLASH-20261113-001</a></strong> (TLP:CLEAR) and <strong>CERT-EU guidance</strong> (<a href="https://cert.europa.eu/blog/from-penetration-testing-to-cyber-threat-beware-of-artex">“From Penetration Testing to Cyber Threat: Beware of ARTEX,”</a> 5 Nov 2026; <a href="https://cert.europa.eu/blog/ai-vulnerability-discovery-defenders-must-adapt">“AI is changing the economics of vulnerability discovery,”</a> 21 Apr 2026; and, for the patching target, <a href="https://cert.europa.eu/blog/close-the-doors-before-the-break">“AI-driven attacks are here. Close the doors before the break,”</a> 16 Dec 2026). Source of each item is tagged [FBI] or [CERT-EU]; items appearing in both are tagged [Both]. Items are summarised, so please refer to the original documents for the full text. Public reporting suggests that ARTEX mainly exploits known types of weakness, faster, so these are hardening and detection measures, not a patch. They can reduce risk but cannot eliminate it.</p>
+    <p class="prio">Three priorities run through both sources: reduce the external attack surface, strengthen identity security, and enhance security monitoring and detection.</p>
+
+    <section>
+    <h2>1. Reduce the external attack surface</h2>
+    <ul class="chk">
+      <li><label><input type="checkbox"><span>Inventory every internet-facing application — including peripheral systems: partner/supplier portals, mobile backends, employee apps, sales-support tools, legacy services, third-party integrations, and apps built by individual business units. <span class="tag">[FBI]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Limit internet exposure to only the assets that genuinely need it; isolate management and control panels from the internet and untrusted networks. <span class="tag">[Both]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Restrict cloud administration, network-device management, app-publishing interfaces, hypervisors and backup platforms to trusted networks or dedicated admin paths. <span class="tag">[FBI]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Establish governance over public-IP allocation; require architecture review before any workload or management interface is exposed to the internet. <span class="tag">[FBI]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Enforce network segmentation; limit exposed APIs and administrative interfaces to what is strictly necessary. <span class="tag">[CERT-EU]</span></span></label></li>
+    </ul>
+    </section>
+    <section>
+    <h2>2. Harden identity and access</h2>
+    <ul class="chk">
+      <li><label><input type="checkbox"><span>Deploy phishing-resistant MFA on critical systems and services. <span class="tag">[CERT-EU]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Rotate credentials, especially any that may have been exposed. <span class="tag">[Both]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Apply least privilege to multi-tenant application permissions and consent grants. <span class="tag">[FBI]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Monitor credential additions, privilege assignments and anomalous app-only activity, especially on high-privilege applications. <span class="tag">[FBI]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Review successful and failed service-principal sign-ins separately; investigate unfamiliar sources — do not limit review to published IOC IPs. <span class="tag">[FBI]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Review Directory Service audit records for new app/service-principal credentials, owners, app-role assignments, consent grants, privileged-role and Conditional Access changes; revoke and rotate if suspicious. <span class="tag">[FBI]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Closely monitor privileged and administrator account activity for anomalies and abuse. <span class="tag">[CERT-EU]</span></span></label></li>
+    </ul>
+    </section>
+    <section>
+    <h2>3. Strengthen application protections</h2>
+    <ul class="chk">
+      <li><label><input type="checkbox"><span>Put guardrails on high-impact business APIs: rate limits, recipient/transaction thresholds and abuse controls; alert when volume is materially abnormal. <span class="tag">[FBI]</span></span></label></li>
+      <li><label><input type="checkbox"><span>On portals, alert on sequential lookups and unusually high records-per-session; enforce server-side authorization; return only the fields required. <span class="tag">[FBI]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Reduce information leakage in error responses — do not return stack traces, SQL errors or internal paths to unauthenticated users, so attackers cannot fingerprint the stack. <span class="tag">[Both]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Protect internet-exposed assets with a web application firewall or equivalent. <span class="tag">[CERT-EU]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Scan code, configuration and environment variables for exposed secrets; rotate exposed credentials promptly. <span class="tag">[FBI]</span></span></label></li>
+    </ul>
+    </section>
+    <section>
+    <h2>4. Patch and vulnerability management</h2>
+    <ul class="chk">
+      <li><label><input type="checkbox"><span>Prioritise emergency patching of internet-exposed assets. CERT-EU’s December 2026 guidance advises patching internet-facing or supplier-accessible systems within one day or less of a fix, using a pre-agreed emergency change procedure with testing and rollback. <span class="tag">[CERT-EU]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Where immediate patching is not possible, deploy compensating controls — WAFs, segmentation, temporary access restrictions. <span class="tag">[CERT-EU]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Run regular vulnerability scans and penetration tests; remediate all findings, including low-severity ones, so AI tools cannot chain minor misconfigurations into higher-impact attacks. <span class="tag">[CERT-EU]</span></span></label></li>
+    </ul>
+    </section>
+    <section>
+    <h2>5. Detection, monitoring and threat hunting</h2>
+    <ul class="chk">
+      <li><label><input type="checkbox"><span>Hunt for artefacts and behaviours consistent with ARTEX usage — automated scanning patterns and specific tool signatures. <span class="tag">[CERT-EU]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Invest in behavioural detection, anomaly monitoring and AI-assisted threat hunting. <span class="tag">[CERT-EU]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Use EDR to detect and block unusual processes such as privilege-escalation attempts; alert on connections to known or suspected threat-actor infrastructure. <span class="tag">[CERT-EU]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Update incident-response plans for faster, higher-volume intrusions; use deception (honeypots) and behavioural analytics to surface weaknesses early. <span class="tag">[CERT-EU]</span></span></label></li>
+    </ul>
+    </section>
+    <section>
+    <h2>6. Zero trust and segmentation</h2>
+    <ul class="chk">
+      <li><label><input type="checkbox"><span>Move enterprise applications behind Zero Trust access to eliminate external exposure where feasible. <span class="tag">[FBI]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Start zero trust with identity — least privilege, verify every request, remove implicit trust — then extend to network and micro-segmentation with continuous verification. <span class="tag">[CERT-EU]</span></span></label></li>
+    </ul>
+    </section>
+    <section>
+    <h2>7. Turn AI on your own systems (defensive use)</h2>
+    <ul class="chk">
+      <li><label><input type="checkbox"><span>Run AI-assisted vulnerability discovery on your own systems before adversaries do. <span class="tag">[CERT-EU]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Validate AI findings before acting, and keep a human in the loop for exploitation and disclosure decisions. <span class="tag">[CERT-EU]</span></span></label></li>
+    </ul>
+    </section>
+    <section>
+    <h2>8. Incident response and evidence preservation</h2>
+    <ul class="chk">
+      <li><label><input type="checkbox"><span>Preserve sign-in/audit records, Microsoft Purview Audit records, SIEM data and Graph telemetry — but do not delay urgent containment to wait for exports. <span class="tag">[FBI]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Keep affected systems and connections disabled until formal restoration guidance; do NOT delete enterprise applications as a first response — preserve configuration and evidence before any irreversible change. <span class="tag">[FBI]</span></span></label></li>
+    </ul>
+    </section>
+    <section>
+    <h2>9. Governance and framework alignment</h2>
+    <ul class="chk">
+      <li><label><input type="checkbox"><span>Align with the ENISA Multilayer Framework for good cybersecurity practices for AI, and the AI profile of NIST CSF 2.0. <span class="tag">[CERT-EU]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Track obligations under the EU AI Act and the Cyber Resilience Act, including vulnerability/incident reporting. <span class="tag">[CERT-EU]</span></span></label></li>
+      <li><label><input type="checkbox"><span>Build cross-functional teams spanning offensive security, AI specialists, incident response and threat intelligence. <span class="tag">[CERT-EU]</span></span></label></li>
+    </ul>
+    </section>
+
+    <p class="disc">Personal views only, not those of my employer. Shared for general information, not as professional advice. Use at your own discretion; I accept no liability for any outcome.</p>
+  </div>
+</article>
+<!-- END OF POST -->
+
+<nav class="sitenav" aria-label="Posts"><p><a href="index.html">All posts</a></p><div><a href="artex-resilience.html">← Building resilience against ARTEX-style attacks</a><span></span></div></nav>
+<style>.sitenav{max-width:700px;margin:0 auto;padding:0 20px 56px;font:16px/1.5 Arial,Helvetica,sans-serif}.sitenav div{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #cfd9e3;padding-top:16px}.sitenav a{color:#1b659c;text-underline-offset:3px}.sitenav .nx{text-align:right}@media print{.sitenav{display:none}}</style>
+</body>
+</html>

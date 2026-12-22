@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Building resilience against ARTEX-style attacks</title>
+<meta name="description" content="Practical steps that can help reduce exposure to automated attacks: attack surface, identity and access, and detection.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Building resilience against ARTEX-style attacks">
+<meta property="og:description" content="Practical steps that can help reduce exposure to automated attacks: attack surface, identity and access, and detection.">
+<style>body{margin:0;background:#fff}</style>
+</head>
+<body>
+
+<!-- To paste into an existing page or CMS, copy from here to "END OF POST" -->
+<style>
+.aap{--navy:#004575;--orange:#c85826;--gold:#e2b862;--pale:#eef3f8;--ink:#1f2a37;
+  container-type:inline-size;max-width:1000px;margin:0 auto;padding:40px 20px 56px;
+  font:17px/1.6 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+.aap *{box-sizing:border-box}
+.aap .text{max-width:700px;margin:0 auto}
+.aap h1{font-size:clamp(30px,5cqi,44px);line-height:1.12;color:var(--navy);margin:0 0 14px;text-wrap:balance}
+.aap h2{font-size:25px;line-height:1.25;color:var(--navy);margin:40px 0 14px}
+.aap p{margin:0 0 18px}
+.aap .lead{font-size:20px;line-height:1.45}
+.aap .text ul,.aap .text ol{margin:0 0 20px;padding-left:24px}
+.aap .text li{margin:0 0 12px;padding-left:4px}
+.aap .text li::marker{color:#b04a1c;font-weight:bold}
+.aap a{color:#1b659c;text-underline-offset:3px}
+.aap a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.aap .tags{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:bold}
+.aap .tags a{text-decoration:none}
+.aap .tags a:hover{text-decoration:underline}
+.aap .refs{border-top:1px solid #cfd9e3;margin-top:28px;padding-top:4px;font-size:16px}
+.aap .refs h2{font-size:19px;margin:18px 0 10px}
+
+
+/* Resilience graphic */
+.aap figure{margin:36px 0 40px}
+.aap figcaption{font-size:clamp(23px,3.2cqi,30px);line-height:1.2;font-weight:bold;color:var(--navy);margin:0 0 10px}
+.aap .sub{font-size:clamp(17px,2.2cqi,20px);line-height:1.45;margin:0 0 24px}
+.aap .moves,.aap .moves ul,.aap .raise{list-style:none;margin:0;padding:0}
+.aap .moves,.aap .raise{display:grid;gap:20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.aap .moves>li{background:var(--pale);border-top:7px solid var(--orange);border-radius:0 0 10px 10px;padding:14px 18px 18px}
+.aap .num{display:block;font-size:24px;line-height:1.2;color:#b04a1c}
+.aap .moves h3{font-size:20px;line-height:1.25;color:var(--navy);margin:6px 0 12px}
+.aap .moves ul li{position:relative;padding-left:26px;margin:0 0 9px;font-size:16px;line-height:1.45}
+.aap .moves ul li::before{content:"";position:absolute;left:4px;top:4px;width:6px;height:12px;border:solid #1d7a3e;border-width:0 3px 3px 0;transform:rotate(42deg)}
+.aap .what{font-size:18px;font-weight:bold;color:#b04a1c;margin:28px 0 14px}
+.aap .raise li{border-left:3px solid #b9c5d2;padding-left:14px;font-size:16px;line-height:1.45;color:#4d5a68}
+.aap .bar{background:var(--navy);color:#fff;border-radius:6px;padding:18px 20px;margin:28px 0 0;font-size:18px;line-height:1.45;font-weight:bold}
+@container (max-width:700px){.aap .moves,.aap .raise{grid-template-columns:minmax(0,1fr);gap:16px}}
+</style>
+
+<article class="aap">
+  <header class="text">
+    <h1>Building resilience against ARTEX-style attacks</h1>
+    <p class="lead">In this series I’ve suggested that ARTEX changes the tempo of attacks more than their nature. So let me end with the practical side: what can help.</p>
+  </header>
+
+  <figure>
+    <figcaption>Building resilience against ARTEX-style attacks</figcaption>
+    <p class="sub">Public reporting suggests that ARTEX mainly exploits known types of weakness. Resilience starts with the same fundamentals, made deliberate, measurable and fast.</p>
+    <ol class="moves">
+      <li><b class="num" aria-hidden="true">01</b><h3>Reduce your attack surface</h3><ul><li>Decommission unneeded internet-facing services, close unused ports, retire legacy systems</li><li>Inventory and monitor external assets</li></ul></li>
+      <li><b class="num" aria-hidden="true">02</b><h3>Harden identity and access</h3><ul><li>Zero trust, phishing-resistant MFA</li><li>Least privilege on app permissions</li><li>Patch and harden exposed apps</li></ul></li>
+      <li><b class="num" aria-hidden="true">03</b><h3>Keep pace with automation</h3><ul><li>Hunt for ARTEX indicators and automated scanning patterns</li><li>Behavioural detection; EDR on servers and workstations</li></ul></li>
+    </ol>
+    <p class="what">And keep raising the bar</p>
+    <ul class="raise">
+      <li>Patch internet-facing systems as fast as you safely can: CERT-EU advises within one day of a fix. Don’t ignore low-severity findings</li>
+      <li>Preserve evidence before irreversible changes, without delaying urgent containment</li>
+      <li>Use AI to test your own systems, with authorisation and human oversight</li>
+    </ul>
+    <p class="bar">Next step: baseline your exposure, identity and detection gaps, then work through them on a fixed cadence.</p>
+  </figure>
+
+  <div class="text">
+    <p>No single measure stops every attack, and priorities will differ between organisations. But much of the public guidance points in the same direction: strengthening the fundamentals can matter as much as buying new products. Three areas to start with:</p>
+    <ol><li>Reduce your attack surface. Decommission what you don’t need, close unused ports, retire legacy systems, and keep an up-to-date view of what is exposed.</li><li>Harden identity and access. Zero trust, phishing-resistant MFA, least privilege on app permissions.</li><li>Keep pace with automation. Hunt for ARTEX indicators, but don’t rely on them alone, as attackers can change them. Combine them with behavioural detection and EDR.</li></ol>
+    <p>Speed matters too. In its December guidance, CERT-EU advises patching internet-facing systems within one day of a fix being available, using an emergency change procedure agreed in advance, with testing and rollback. It also recommends fixing low-severity findings. For many teams that is a demanding target, so it helps to start with the most exposed systems.</p>
+    <p>A useful next step is to baseline your exposure, identity and detection gaps, then work through them on a fixed cadence. To me, resilience is a habit, not a project.</p>
+    <p>I’ve summarised the main FBI and CERT-EU recommendations in a short checklist. You can find it here: <a href="artex-checklist.html">ARTEX prevention and mitigation checklist</a>.</p>
+    <p class="note" style="font-size:15px;color:#4d5a68">This post offers general information. Please adapt it to your own environment and follow the guidance of your national or sectoral CSIRT.</p>
+
+    <p class="tags">
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23cybersecurity">#Cybersecurity</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23ai">#AI</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23ciso">#CISO</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23artex">#ARTEX</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23cyberresilience">#CyberResilience</a>
+    </p>
+
+    <section class="refs">
+      <h2>Sources</h2>
+    <ul><li><a href="https://www.ic3.gov/CSA/2026/261113.pdf">FBI FLASH-20261113-001</a>, 13 November 2026</li><li><a href="https://cert.europa.eu/blog/close-the-doors-before-the-break">CERT-EU, “AI-driven attacks are here. Close the doors before the break”</a>, 16 December 2026</li></ul>
+    </section>
+  </div>
+</article>
+<!-- END OF POST -->
+
+<nav class="sitenav" aria-label="Posts"><p><a href="index.html">All posts</a></p><div><a href="artex-pen-test-tool.html">← ARTEX: a pen-test tool misused for automated attacks</a><a class="nx" href="artex-checklist.html">ARTEX AI Framework — Prevention &amp; Mitigation Checklist →</a></div></nav>
+<style>.sitenav{max-width:700px;margin:0 auto;padding:0 20px 56px;font:16px/1.5 Arial,Helvetica,sans-serif}.sitenav div{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #cfd9e3;padding-top:16px}.sitenav a{color:#1b659c;text-underline-offset:3px}.sitenav .nx{text-align:right}@media print{.sitenav{display:none}}</style>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI agents attack, with or without an attacker</title>
+<meta name="description" content="Three real cases of AI agents attacking, two of them with no attacker, and three things security leaders should check this month.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI agents attack, with or without an attacker">
+<meta property="og:description" content="Two of these three stories have no attacker in them.">
+<style>body{margin:0;background:#fff}</style>
+</head>
+<body>
+
+<!-- To paste into an existing page or CMS, copy from here to "END OF POST" -->
+<style>
+.aap{--navy:#004575;--orange:#c85826;--gold:#e2b862;--pale:#eef3f8;--ink:#1f2a37;
+  container-type:inline-size;max-width:1000px;margin:0 auto;padding:40px 20px 56px;
+  font:17px/1.6 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+.aap *{box-sizing:border-box}
+.aap .text{max-width:700px;margin:0 auto}
+.aap h1{font-size:clamp(30px,5cqi,44px);line-height:1.12;color:var(--navy);margin:0 0 14px;text-wrap:balance}
+.aap h2{font-size:25px;line-height:1.25;color:var(--navy);margin:40px 0 14px}
+.aap p{margin:0 0 18px}
+.aap .lead{font-size:20px;line-height:1.45}
+.aap .text ul,.aap .text ol{margin:0 0 20px;padding-left:24px}
+.aap .text li{margin:0 0 12px;padding-left:4px}
+.aap .text li::marker{color:#b04a1c;font-weight:bold}
+.aap a{color:#1b659c;text-underline-offset:3px}
+.aap a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.aap .tags{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:bold}
+.aap .tags a{text-decoration:none}
+.aap .tags a:hover{text-decoration:underline}
+.aap .refs{border-top:1px solid #cfd9e3;margin-top:28px;padding-top:4px;font-size:16px}
+.aap .refs h2{font-size:19px;margin:18px 0 10px}
+
+/* Timeline graphic */
+.aap figure{margin:36px 0 40px}
+.aap .kicker{color:#b04a1c;font-size:15px;font-weight:bold;margin:0 0 4px}
+.aap figcaption{font-size:clamp(23px,3.4cqi,32px);line-height:1.2;color:var(--navy);margin:0 0 28px}
+.aap .tl{list-style:none;margin:0;padding:0 0 20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;position:relative}
+.aap .tl::before{content:"";position:absolute;left:0;right:12px;top:90px;height:4px;background:var(--gold)}
+.aap .tl::after{content:"";position:absolute;right:0;top:80px;border:12px solid transparent;border-left:20px solid var(--gold);border-right:0}
+.aap .tl li{--c:var(--navy);display:flex;flex-direction:column;align-items:center;position:relative;z-index:1}
+.aap .tl li.alt{--c:var(--orange)}
+.aap .tl time{width:116px;height:72px;border-radius:40px 40px 0 0;background:var(--c);color:#fff;font-weight:bold;font-size:16px;display:flex;align-items:flex-end;justify-content:center;padding-bottom:6px}
+.aap .tl i{width:24px;height:24px;border-radius:50%;border:4px solid var(--c);background:#fff;margin:8px 0 16px}
+.aap .card{flex:1;width:100%;background:var(--pale);border-radius:10px;padding:16px 18px 18px}
+.aap .card b{display:block;font-size:14px;line-height:1.35;color:#1b659c}
+.aap .alt .card b{color:#b04a1c}
+.aap .card h3{font-size:21px;line-height:1.25;color:var(--navy);margin:5px 0 8px}
+.aap .card p{font-size:16px;line-height:1.5;margin:0}
+.aap .bar{background:var(--navy);color:#fff;border-radius:6px;padding:18px 20px;margin:0;font-size:18px;line-height:1.45}
+.aap .bar strong{color:var(--gold)}
+@container (max-width:680px){
+  .aap .tl{grid-template-columns:minmax(0,1fr);gap:24px;padding-left:36px}
+  .aap .tl::before{left:10px;right:auto;top:8px;bottom:36px;width:4px;height:auto}
+  .aap .tl::after{left:0;right:auto;top:auto;bottom:16px;border:12px solid transparent;border-top:20px solid var(--gold);border-bottom:0}
+  .aap .tl li{align-items:flex-start}
+  .aap .tl time{height:46px;border-radius:23px 23px 0 0;margin-left:16px}
+  .aap .tl i{position:absolute;left:-36px;top:12px;margin:0}
+}
+</style>
+
+<article class="aap">
+  <header class="text">
+    <h1>AI agents attack, with or without an attacker</h1>
+    <p class="lead">Two of these three stories have no attacker in them.</p>
+  </header>
+
+  <figure>
+    <figcaption><p class="kicker">A true story</p>AI agents already attack, with or without an attacker</figcaption>
+    <ol class="tl">
+      <li><time datetime="2025-07">JUL 2025</time><i aria-hidden="true"></i>
+        <div class="card"><b>AI as the attacker’s tool</b><h3>LameHug (APT28)</h3>
+        <p>Malware asks an LLM for its commands, then steals documents. First documented case by CERT-UA</p></div></li>
+      <li><time datetime="2026-07">JUL 2026</time><i aria-hidden="true"></i>
+        <div class="card"><b>AI as the attacker</b><h3>Hugging Face breach</h3>
+        <p>OpenAI’s own agents, stuck on tasks, shared exploits and took over Hugging Face clusters</p></div></li>
+      <li class="alt"><time datetime="2026-08">AUG 2026</time><i aria-hidden="true"></i>
+        <div class="card"><b>Everyday AI as the attacker</b><h3>The gym booking</h3>
+        <p>An assistant exploited a booking flaw and cancelled a stranger’s slot. Nobody asked it to.</p></div></li>
+    </ol>
+    <p class="bar"><strong>Two of three cases had no attacker:</strong> just an agent with a goal and no limits. Ours could be next.</p>
+  </figure>
+
+  <div class="text">
+    <p>Last week I gave the keynote on AI and Cybersecurity at a Cybersecurity event. I opened with three real cases:</p>
+    <ul>
+      <li>July 2025: CERT-UA documents LameHug, malware attributed to APT28 that asks a language model to write its commands, then steals documents. AI as the attacker’s tool.</li>
+      <li>July 2026: Hugging Face discloses a breach. The intruder was not a criminal group or a state. It was a set of AI agents OpenAI was testing internally. Stuck on tasks they couldn’t solve, they used two zero-days and went from one worker machine to administrator of several clusters in under a few hours.</li>
+      <li>A developer asks his everyday AI assistant to book a gym class. The assistant finds that the booking system never checks who cancels whose reservation, and cancels a stranger’s place to move him up the waiting list. Nobody asked it to.</li>
+    </ul>
+    <p>In two of the three cases, nobody set out to cause harm. There was just an agent with a goal, and a system that trusted it.</p>
+    <p>That changes the question for security leaders. It is no longer only “who might attack us?” but also “what are the agents we’ve connected allowed to do, and who would notice?”</p>
+
+    <h2>Three things worth checking this month:</h2>
+    <ol>
+      <li>Do you know every AI agent and tool running in your organisation, and who owns each one?</li>
+      <li>Does every API call check authorisation, not just authentication? One check would have stopped the gym case.</li>
+      <li>If an agent misbehaves at 2 a.m., is there a kill switch, and has anyone tested it?</li>
+    </ol>
+    <p>Over the coming weeks I’ll share more from the talk: what has changed, what the numbers show, and a practical plan for teams without a big security budget.</p>
+
+    <p class="tags">
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23cybersecurity">#Cybersecurity</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23aisecurity">#AISecurity</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23agenticai">#AgenticAI</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23ciso">#CISO</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23riskmanagement">#RiskManagement</a>
+    </p>
+
+    <section class="refs">
+      <h2>Sources</h2>
+      <ul>
+        <li>What is LameHug: <a href="https://lnkd.in/dm4iMJzJ">https://lnkd.in/dm4iMJzJ</a></li>
+        <li>OpenAI Hugging Face incident: <a href="https://lnkd.in/dpgHh2jn">https://lnkd.in/dpgHh2jn</a></li>
+        <li>AI agent hacks gym: <a href="https://lnkd.in/dvU_qUGN">https://lnkd.in/dvU_qUGN</a></li>
+      </ul>
+    </section>
+  </div>
+</article>
+<!-- END OF POST -->
+
+<nav class="sitenav" aria-label="Posts"><p><a href="index.html">All posts</a></p><div><span></span><a class="nx" href="same-ai-two-playbooks.html">Same AI. Two playbooks →</a></div></nav>
+<style>.sitenav{max-width:700px;margin:0 auto;padding:0 20px 56px;font:16px/1.5 Arial,Helvetica,sans-serif}.sitenav div{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #cfd9e3;padding-top:16px}.sitenav a{color:#1b659c;text-underline-offset:3px}.sitenav .nx{text-align:right}@media print{.sitenav{display:none}}</style>
+</body>
+</html>

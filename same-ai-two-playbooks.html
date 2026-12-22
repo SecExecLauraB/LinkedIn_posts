@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Same AI. Two playbooks</title>
+<meta name="description" content="Attackers and defenders now use the same AI tools and agents, at every stage of an attack. A side-by-side comparison in five stages.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Same AI. Two playbooks">
+<meta property="og:description" content="Attackers and defenders now use the same tools and agents, at every stage of an attack.">
+<style>body{margin:0;background:#fff}</style>
+</head>
+<body>
+
+<!-- To paste into an existing page or CMS, copy from here to "END OF POST" -->
+<style>
+.aap{--navy:#004575;--orange:#c85826;--gold:#e2b862;--pale:#eef3f8;--ink:#1f2a37;
+  container-type:inline-size;max-width:1000px;margin:0 auto;padding:40px 20px 56px;
+  font:17px/1.6 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff}
+.aap *{box-sizing:border-box}
+.aap .text{max-width:700px;margin:0 auto}
+.aap h1{font-size:clamp(30px,5cqi,44px);line-height:1.12;color:var(--navy);margin:0 0 14px;text-wrap:balance}
+.aap h2{font-size:25px;line-height:1.25;color:var(--navy);margin:40px 0 14px}
+.aap p{margin:0 0 18px}
+.aap .lead{font-size:20px;line-height:1.45}
+.aap .text ul,.aap .text ol{margin:0 0 20px;padding-left:24px}
+.aap .text li{margin:0 0 12px;padding-left:4px}
+.aap .text li::marker{color:#b04a1c;font-weight:bold}
+.aap a{color:#1b659c;text-underline-offset:3px}
+.aap a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.aap .tags{margin-top:28px;display:flex;flex-wrap:wrap;gap:6px 16px;font-weight:bold}
+.aap .tags a{text-decoration:none}
+.aap .tags a:hover{text-decoration:underline}
+
+.aap .text ul.stages{list-style:none;padding:0}
+.aap .stages li{display:flex;gap:12px;padding:0}
+
+/* Comparison graphic */
+.aap figure{margin:36px 0 40px}
+.aap figcaption{font-size:clamp(25px,3.6cqi,34px);line-height:1.2;color:var(--navy);margin:0 0 10px}
+.aap .sub{font-size:clamp(18px,2.4cqi,22px);line-height:1.4;margin:0 0 20px}
+.aap .sub strong{color:var(--navy)}
+.aap .vs{width:100%;border-collapse:separate;border-spacing:0 10px;table-layout:fixed;margin:0}
+.aap .vs th,.aap .vs td{border:0;text-align:left;vertical-align:middle}
+.aap .vs thead th{font-size:16px;line-height:1.35;padding:0 0 2px;background:none}
+.aap .vs .o{color:#b04a1c}
+.aap .vs .d{color:var(--navy);text-align:right}
+.aap .vs .m{width:23%}
+.aap .vs td{padding:14px 18px;font-size:17px;line-height:1.4;font-weight:bold;border-radius:6px;color:var(--ink)}
+.aap .vs .off{background:#f9f0eb}
+.aap .vs .def{background:var(--pale)}
+.aap .vs tbody th{padding:0 14px;background:none;height:1px}
+.aap .vs tbody th span{display:flex;align-items:center;justify-content:center;text-align:center;height:100%;min-height:54px;padding:8px 12px;border-radius:40px;background:var(--navy);color:#fff;font-size:17px;line-height:1.25}
+.aap .vs .lab{display:none}
+.aap .hid{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@container (max-width:680px){
+  .aap .vs,.aap .vs tbody{display:block}
+  .aap .vs thead{display:none}
+  .aap .vs tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 22px}
+  .aap .vs tbody th{grid-column:1/-1;order:-1;padding:0;height:auto}
+  .aap .vs tbody th span{min-height:44px}
+  .aap .vs td{padding:12px 14px;font-size:16px}
+  .aap .vs .lab{display:block;font-size:14px;margin:0 0 3px;color:var(--navy)}
+  .aap .vs .off .lab{color:#b04a1c}
+}
+</style>
+
+<article class="aap">
+  <header class="text">
+    <h1>Same AI. Two playbooks. ⚖️</h1>
+    <p>At my recent keynote on AI and Cybersecurity, one slide got more attention than any other. Its message is simple: attackers and defenders now use the same tools and agents, at every stage of an attack.</p>
+  </header>
+
+  <figure>
+    <figcaption>Same AI, two playbooks</figcaption>
+    <p class="sub"><strong>Attackers and defenders use the same tools and agents</strong> at every stage of an attack.</p>
+    <table class="vs" role="table">
+      <thead role="rowgroup">
+        <tr role="row"><th role="columnheader" scope="col" class="o">Offence · how attackers use AI</th><th role="columnheader" scope="col" class="m"><span class="hid">Stage</span></th><th role="columnheader" scope="col" class="d">Defence · how we can use AI</th></tr>
+      </thead>
+      <tbody role="rowgroup">
+        <tr role="row"><td role="cell" class="off"><span class="lab" aria-hidden="true">Offence</span>Maps exposed assets, profiles staff online</td><th role="rowheader" scope="row"><span>Reconnaissance</span></th><td role="cell" class="def"><span class="lab" aria-hidden="true">Defence</span>Monitors our attack surface continuously</td></tr>
+        <tr role="row"><td role="cell" class="off"><span class="lab" aria-hidden="true">Offence</span>Finds zero-days; weaponises patches in days</td><th role="rowheader" scope="row"><span>Finding flaws</span></th><td role="cell" class="def"><span class="lab" aria-hidden="true">Defence</span>Finds and fixes our own flaws first</td></tr>
+        <tr role="row"><td role="cell" class="off"><span class="lab" aria-hidden="true">Offence</span>Flawless phishing and cloned voices, at scale</td><th role="rowheader" scope="row"><span>Getting in</span></th><td role="cell" class="def"><span class="lab" aria-hidden="true">Defence</span>Triages phishing and flags unusual logins</td></tr>
+        <tr role="row"><td role="cell" class="off"><span class="lab" aria-hidden="true">Offence</span>Agents run commands and move laterally</td><th role="rowheader" scope="row"><span>Acting inside</span></th><td role="cell" class="def"><span class="lab" aria-hidden="true">Defence</span>Correlates alerts into one timeline in minutes</td></tr>
+        <tr role="row"><td role="cell" class="off"><span class="lab" aria-hidden="true">Offence</span>Thousands of attempts in parallel, 24/7</td><th role="rowheader" scope="row"><span>Speed and scale</span></th><td role="cell" class="def"><span class="lab" aria-hidden="true">Defence</span>Ranks by real exploitation, responds fast</td></tr>
+      </tbody>
+    </table>
+  </figure>
+
+  <div class="text">
+    <ul class="stages">
+      <li><span aria-hidden="true">🔍</span><span><strong>Reconnaissance</strong>: attackers map exposed assets and profile staff online. Defenders can monitor their own attack surface continuously.</span></li>
+      <li><span aria-hidden="true">🐞</span><span><strong>Finding flaws</strong>: attackers find zero-days and weaponise patches within days. Defenders can find and fix their own flaws first.</span></li>
+      <li><span aria-hidden="true">🎣</span><span><strong>Getting in</strong>: AI makes phishing flawless and voice cloning cheap, at scale. Defenders can triage phishing and flag unusual logins.</span></li>
+      <li><span aria-hidden="true">🕵️</span><span><strong>Acting inside</strong>: agents run commands and move laterally. Defenders can correlate alerts into a single timeline in minutes.</span></li>
+      <li><span aria-hidden="true">⚡</span><span><strong>Speed and scale</strong>: attackers run thousands of attempts in parallel, 24/7. Defenders can prioritise by real exploitation and respond fast.</span></li>
+    </ul>
+    <p>The technology doesn’t take sides. What makes the difference is who adopts it with clear governance, strong identity controls and people trained to use it well.</p>
+    <p>AI won’t replace the security team, but it is changing the pace of the game.</p>
+    <p>Attackers are already using it to move faster. Defenders who don’t will fall behind.</p>
+    <p>Where is your organisation putting AI to work first in its defences: detection, triage, phishing, something else?</p>
+
+    <p class="tags">
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23cybersecurity">#Cybersecurity</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23ai">#AI</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23aisecurity">#AISecurity</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23iam">#IAM</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23ciso">#CISO</a>
+      <a href="https://www.linkedin.com/search/results/all/?keywords=%23cyberresilience">#CyberResilience</a>
+    </p>
+  </div>
+</article>
+<!-- END OF POST -->
+
+<nav class="sitenav" aria-label="Posts"><p><a href="index.html">All posts</a></p><div><a href="ai-agents-attack.html">← AI agents attack, with or without an attacker</a><a class="nx" href="ai-models-that-can-hack.html">A year of AI models that can hack →</a></div></nav>
+<style>.sitenav{max-width:700px;margin:0 auto;padding:0 20px 56px;font:16px/1.5 Arial,Helvetica,sans-serif}.sitenav div{display:grid;grid-template-columns:1fr 1fr;gap:20px;border-top:1px solid #cfd9e3;padding-top:16px}.sitenav a{color:#1b659c;text-underline-offset:3px}.sitenav .nx{text-align:right}@media print{.sitenav{display:none}}</style>
+</body>
+</html>
